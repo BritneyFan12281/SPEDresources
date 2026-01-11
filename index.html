@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Together We Thrive | Special Education Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Lexend', sans-serif;
+            background-color: #f0f9ff;
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card-hover:hover {
+            transform: scale(1.02);
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .nav-tab.active {
+            background-color: white;
+            color: #1e40af;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white p-6 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                <div class="bg-white p-3 rounded-full shadow-inner">
+                    <i class="fas fa-heart text-pink-500 text-3xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-3xl font-bold tracking-tight">Together We Thrive</h1>
+                    <p class="text-purple-100 font-light italic">Empowering families, enriching lives.</p>
+                </div>
+            </div>
+            <div class="bg-white/20 backdrop-blur-md px-4 py-2 rounded-lg border border-white/30 hidden md:block">
+                <span class="text-sm font-semibold">📍 Community Support Center</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-blue-600 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto overflow-x-auto">
+            <div class="flex whitespace-nowrap p-2">
+                <button onclick="openTab('home')" id="defaultOpen" class="nav-tab px-6 py-3 text-white font-semibold rounded-t-lg hover:bg-blue-500 transition-all flex items-center space-x-2">
+                    <i class="fas fa-house"></i> <span>Home</span>
+                </button>
+                <button onclick="openTab('lifeskills')" class="nav-tab px-6 py-3 text-white font-semibold rounded-t-lg hover:bg-blue-500 transition-all flex items-center space-x-2">
+                    <i class="fas fa-utensils"></i> <span>Life Skills</span>
+                </button>
+                <button onclick="openTab('resources')" class="nav-tab px-6 py-3 text-white font-semibold rounded-t-lg hover:bg-blue-500 transition-all flex items-center space-x-2">
+                    <i class="fas fa-book-open"></i> <span>Resources</span>
+                </button>
+                <button onclick="openTab('respite')" class="nav-tab px-6 py-3 text-white font-semibold rounded-t-lg hover:bg-blue-500 transition-all flex items-center space-x-2">
+                    <i class="fas fa-couch"></i> <span>Respite Care</span>
+                </button>
+                <button onclick="openTab('inclusion')" class="nav-tab px-6 py-3 text-white font-semibold rounded-t-lg hover:bg-blue-500 transition-all flex items-center space-x-2">
+                    <i class="fas fa-users"></i> <span>Inclusion</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- HOME TAB -->
+        <section id="home" class="tab-content">
+            <div class="grid md:grid-cols-2 gap-8 items-center bg-white p-8 rounded-3xl shadow-xl">
+                <div>
+                    <h2 class="text-4xl font-bold text-blue-900 mb-6">Welcome to Your Community Hub</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        We believe every child and individual deserves to feel included, supported, and empowered. This platform is a curated space for families of children with diverse needs to find tools, support, and hope.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-green-100 text-green-700 px-4 py-2 rounded-full font-bold">✓ Daily Activities</div>
+                        <div class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full font-bold">✓ Family Advocacy</div>
+                        <div class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-bold">✓ Local Events</div>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1591123720164-de1348028a82?auto=format&fit=crop&q=80&w=800" alt="Children playing together" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- LIFE SKILLS TAB -->
+        <section id="lifeskills" class="tab-content">
+            <h2 class="text-3xl font-bold text-purple-800 mb-6 text-center">Interactive Life Skills</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Skill Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border-b-8 border-green-500 card-hover">
+                    <div class="text-4xl mb-4 text-green-500"><i class="fas fa-shopping-basket"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Grocery Shopping</h3>
+                    <p class="text-gray-600 mb-4">Printable visual checklists for the store, budget matching games, and social scripts for checking out.</p>
+                    <button class="bg-green-500 text-white px-4 py-2 rounded-lg font-bold">View Activity</button>
+                </div>
+                <!-- Skill Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border-b-8 border-orange-500 card-hover">
+                    <div class="text-4xl mb-4 text-orange-500"><i class="fas fa-clock"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Morning Routines</h3>
+                    <p class="text-gray-600 mb-4">Customizable visual schedules to help with independence during morning transitions.</p>
+                    <button class="bg-orange-500 text-white px-4 py-2 rounded-lg font-bold">Create Schedule</button>
+                </div>
+                <!-- Skill Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border-b-8 border-blue-500 card-hover">
+                    <div class="text-4xl mb-4 text-blue-500"><i class="fas fa-comments"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Social Conversations</h3>
+                    <p class="text-gray-600 mb-4">"Conversation Starters" cards and role-playing videos for making new friends at the park.</p>
+                    <button class="bg-blue-500 text-white px-4 py-2 rounded-lg font-bold">Practice Skills</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESOURCES TAB -->
+        <section id="resources" class="tab-content">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-indigo-800 mb-8 border-b pb-4">Educational & Legal Resources</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4 p-4 hover:bg-indigo-50 rounded-xl transition-colors cursor-pointer">
+                        <div class="bg-indigo-600 text-white p-3 rounded-lg"><i class="fas fa-file-signature text-xl"></i></div>
+                        <div>
+                            <h4 class="font-bold text-lg">IEP/504 Guide for Parents</h4>
+                            <p class="text-gray-600">Understand your rights and learn how to advocate for your child's needs in school meetings.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 p-4 hover:bg-indigo-50 rounded-xl transition-colors cursor-pointer">
+                        <div class="bg-indigo-600 text-white p-3 rounded-lg"><i class="fas fa-brain text-xl"></i></div>
+                        <div>
+                            <h4 class="font-bold text-lg">Assistive Technology Directory</h4>
+                            <p class="text-gray-600">A curated list of apps, communication devices, and sensory tools reviewed by families.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 p-4 hover:bg-indigo-50 rounded-xl transition-colors cursor-pointer">
+                        <div class="bg-indigo-600 text-white p-3 rounded-lg"><i class="fas fa-balance-scale text-xl"></i></div>
+                        <div>
+                            <h4 class="font-bold text-lg">Disability Rights & Legislation</h4>
+                            <p class="text-gray-600">Updates on local and federal laws impacting the special education community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPITE TAB -->
+        <section id="respite" class="tab-content">
+            <div class="bg-yellow-50 rounded-3xl p-8 border-2 border-yellow-200">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold text-yellow-800 mb-4">Finding Care & Connection</h2>
+                    <p class="text-yellow-700 mb-8">Caring for your loved ones is a beautiful journey, but every caregiver needs time to recharge. Explore our respite care network.</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 text-left">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-yellow-100">
+                            <h3 class="font-bold text-lg mb-2 text-yellow-800"><i class="fas fa-search-location mr-2"></i> Provider Registry</h3>
+                            <p class="text-gray-600 text-sm mb-4">Verified list of respite care providers in our local community with specialized training.</p>
+                            <a href="#" class="text-yellow-600 font-bold hover:underline">Search Map &rarr;</a>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-yellow-100">
+                            <h3 class="font-bold text-lg mb-2 text-yellow-800"><i class="fas fa-hand-holding-heart mr-2"></i> Funding Assistance</h3>
+                            <p class="text-gray-600 text-sm mb-4">Learn about grants, Medicaid waivers, and local charities that help cover respite costs.</p>
+                            <a href="#" class="text-yellow-600 font-bold hover:underline">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INCLUSION TAB -->
+        <section id="inclusion" class="tab-content">
+            <div class="bg-gradient-to-br from-pink-50 to-purple-50 p-8 rounded-3xl shadow-lg border border-pink-100">
+                <h2 class="text-3xl font-bold text-pink-700 mb-6 flex items-center">
+                    <i class="fas fa-globe-americas mr-3"></i> Inclusion in Action
+                </h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div>
+                        <h3 class="text-xl font-bold text-purple-800 mb-4 underline decoration-pink-300">For Schools</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-check-circle text-green-500"></i>
+                                <span>Peer Buddy Program Starter Kit</span>
+                            </li>
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-check-circle text-green-500"></i>
+                                <span>Sensory-Friendly Assembly Tips</span>
+                            </li>
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-check-circle text-green-500"></i>
+                                <span>Inclusive Playground Recommendations</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-purple-800 mb-4 underline decoration-pink-300">For Community Partners</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-certificate text-pink-500"></i>
+                                <span>Becoming a "Sensory-Safe" Business</span>
+                            </li>
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-certificate text-pink-500"></i>
+                                <span>Adaptive Sports Program Directory</span>
+                            </li>
+                            <li class="flex items-center space-x-3 bg-white p-3 rounded-lg shadow-sm">
+                                <i class="fas fa-certificate text-pink-500"></i>
+                                <span>Inclusion Training for Youth Leaders</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="hover:text-white transition-colors text-2xl"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition-colors text-2xl"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors text-2xl"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="text-sm">Made with ❤️ for the Special Education Community.</p>
+            <p class="text-xs mt-2 uppercase tracking-widest">&copy; 2024 Together We Thrive. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(tabName) {
+            // Hide all elements with class="tab-content"
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+
+            // Remove "active" class from all tab buttons
+            tablinks = document.getElementsByClassName("nav-tab");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+
+            // Show the current tab, and add an "active" class to the button that opened the tab
+            document.getElementById(tabName).classList.add("active");
+            event.currentTarget.classList.add("active");
+            
+            // Scroll to top of content on mobile
+            if(window.innerWidth < 768) {
+                window.scrollTo({ top: 150, behavior: 'smooth' });
+            }
+        }
+
+        // Set the default tab to open
+        document.getElementById("defaultOpen").click();
+    </script>
+</body>
+</html>
